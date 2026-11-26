@@ -5,6 +5,8 @@ export default function Navbar() {
     <header className="topo">
       <Link href="/">Acervo do Sertão</Link>
       <Link href="/livros">Livros</Link>
+      <Link href="/autores">Autores</Link>
+      <Link href="/epocas">Épocas</Link>
     </header>
   );
 }
