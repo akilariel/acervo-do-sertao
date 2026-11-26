@@ -1,6 +1,10 @@
 import Link from "next/link";
+import { livros } from "@/data/livros";
+import LivroCard from "@/components/LivroCard";
 
 export default function Home() {
+  const destaques = livros.slice(0, 6);
+
   return (
     <div>
       <section className="hero">
@@ -14,8 +18,12 @@ export default function Home() {
         </Link>
       </section>
 
-      <h2>Em breve</h2>
-      <p>Os livros em destaque vão aparecer aqui.</p>
+      <h2>Em destaque</h2>
+      <div className="lista">
+        {destaques.map((livro) => (
+          <LivroCard key={livro.id} livro={livro} />
+        ))}
+      </div>
     </div>
   );
 }
