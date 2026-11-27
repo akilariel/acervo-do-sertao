@@ -31,10 +31,15 @@ h1, h2 {
   z-index: 10;
 }
 
-.topo a {
+.topo a,
+.topo button {
   color: #f7f1e9;
   text-decoration: none;
+  background: none;
+  border: none;
   font-size: 15px;
+  cursor: pointer;
+  font-family: inherit;
 }
 
 .topo a:first-child {
@@ -43,7 +48,8 @@ h1, h2 {
   margin-right: 12px;
 }
 
-.topo a:hover {
+.topo a:hover,
+.topo button:hover {
   color: #d4a574;
 }
 
@@ -169,6 +175,10 @@ button,
 button:hover,
 .botao:hover {
   background: #6f4a2f;
+}
+
+.erro {
+  color: #9b2c2c;
 }
 
 .rodape {
