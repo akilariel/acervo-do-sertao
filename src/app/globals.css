@@ -68,6 +68,12 @@ h1, h2 {
   max-width: 520px;
 }
 
+.hero .botao {
+  background: #d4a574;
+  color: #3d2b1f;
+  font-weight: bold;
+}
+
 /* Lista e cards */
 .lista {
   display: grid;
@@ -97,6 +103,13 @@ h1, h2 {
   color: #6b5344;
 }
 
+.card a {
+  color: #8b5e3c;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 4px;
+}
+
 .capa {
   width: 100%;
   aspect-ratio: 2 / 3;
@@ -105,12 +118,30 @@ h1, h2 {
   background: #e8d9c8;
 }
 
-input {
+/* Formulários */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+}
+
+input,
+select,
+textarea {
   padding: 10px 12px;
   font-size: 15px;
   border: 1px solid #cbbba8;
   border-radius: 4px;
+  font-family: inherit;
   background: #fffdf9;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #8b5e3c;
+  border-color: transparent;
 }
 
 .busca {
@@ -120,14 +151,24 @@ input {
   box-sizing: border-box;
 }
 
+/* Botões */
+button,
 .botao {
-  background: #d4a574;
-  color: #3d2b1f;
-  padding: 10px 18px;
+  background: #8b5e3c;
+  color: #fffdf9;
+  border: none;
+  padding: 9px 16px;
   border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
   text-decoration: none;
-  font-weight: bold;
   display: inline-block;
+  font-family: inherit;
+}
+
+button:hover,
+.botao:hover {
+  background: #6f4a2f;
 }
 
 .rodape {
@@ -159,4 +200,22 @@ input {
 .capa-texto span {
   font-size: 12px;
   opacity: 0.9;
+}
+
+/* Ações de editar e excluir */
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.acoes .botao,
+.acoes button {
+  flex: 1;
+  text-align: center;
 }

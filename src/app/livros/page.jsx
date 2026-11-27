@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import { livros } from "@/data/livros";
 import LivroCard from "@/components/LivroCard";
 
@@ -19,9 +20,19 @@ export default function Livros() {
         value={busca}
         onChange={(e) => setBusca(e.target.value)}
       />
+      <Link href="/livros/novo" className="botao">
+        Novo livro
+      </Link>
       <div className="lista">
         {livrosFiltrados.map((livro) => (
-          <LivroCard key={livro.id} livro={livro} />
+          <div key={livro.id} className="item">
+            <LivroCard livro={livro} />
+            <div className="acoes">
+              <Link href={`/livros/${livro.id}/editar`} className="botao">
+                Editar
+              </Link>
+            </div>
+          </div>
         ))}
       </div>
       {livrosFiltrados.length === 0 && <p>Nenhum livro encontrado.</p>}
