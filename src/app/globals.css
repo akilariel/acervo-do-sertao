@@ -18,6 +18,7 @@ h1, h2 {
   font-weight: normal;
 }
 
+/* Barra do topo */
 .topo {
   display: flex;
   flex-wrap: wrap;
@@ -25,6 +26,9 @@ h1, h2 {
   align-items: center;
   background: #5c3d2e;
   padding: 14px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 .topo a {
@@ -36,6 +40,11 @@ h1, h2 {
 .topo a:first-child {
   font-weight: bold;
   font-size: 18px;
+  margin-right: 12px;
+}
+
+.topo a:hover {
+  color: #d4a574;
 }
 
 /* Hero */

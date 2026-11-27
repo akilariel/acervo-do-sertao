@@ -7,6 +7,7 @@ export default function Navbar() {
       <Link href="/livros">Livros</Link>
       <Link href="/autores">Autores</Link>
       <Link href="/epocas">Épocas</Link>
+      <Link href="/colecoes">Coleções</Link>
     </header>
   );
 }
