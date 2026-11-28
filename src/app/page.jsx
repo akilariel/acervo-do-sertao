@@ -1,8 +1,15 @@
+"use client";
 import Link from "next/link";
-import { livros } from "@/data/livros";
+import { useQuery } from "@tanstack/react-query";
+import { listar } from "@/lib/api";
 import LivroCard from "@/components/LivroCard";
 
 export default function Home() {
+  const { data: livros = [] } = useQuery({
+    queryKey: ["livros"],
+    queryFn: () => listar("Livro"),
+  });
+
   const destaques = livros.slice(0, 6);
 
   return (

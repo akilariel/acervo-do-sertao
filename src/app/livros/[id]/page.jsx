@@ -1,13 +1,19 @@
 "use client";
+import { useQuery } from "@tanstack/react-query";
 import { useParams } from "next/navigation";
 import Link from "next/link";
-import { livros } from "@/data/livros";
+import { buscar } from "@/lib/api";
 import Capa from "@/components/Capa";
 
 export default function DetalheLivro() {
   const { id } = useParams();
-  const livro = livros.find((l) => l.id === id);
 
+  const { data: livro, isLoading } = useQuery({
+    queryKey: ["livro", id],
+    queryFn: () => buscar("Livro", id),
+  });
+
+  if (isLoading) return <p>Carregando...</p>;
   if (!livro) return <p>Livro não encontrado.</p>;
 
   return (

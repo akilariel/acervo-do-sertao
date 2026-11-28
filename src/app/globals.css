@@ -229,3 +229,11 @@ button:hover,
   flex: 1;
   text-align: center;
 }
+
+.perigo {
+  background: #9b2c2c;
+}
+
+.perigo:hover {
+  background: #7a2222;
+}
