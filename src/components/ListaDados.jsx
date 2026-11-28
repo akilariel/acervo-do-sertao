@@ -1,10 +1,21 @@
-export default function ListaDados({ titulo, itens = [], campos = [] }) {
+"use client";
+import { useQuery } from "@tanstack/react-query";
+import { listar } from "@/lib/api";
+
+export default function ListaDados({ classe, titulo, campos = [] }) {
+  const { data = [], isLoading } = useQuery({
+    queryKey: [classe],
+    queryFn: () => listar(classe),
+  });
+
+  if (isLoading) return <p>Carregando...</p>;
+
   return (
     <div>
       <h1>{titulo}</h1>
       <div className="lista">
-        {itens.map((item) => (
-          <div key={item.nome} className="card">
+        {data.map((item) => (
+          <div key={item.id} className="card">
             <h3>{item.nome}</h3>
             {campos.map((campo) =>
               item[campo] ? <p key={campo}>{item[campo]}</p> : null
@@ -12,7 +23,7 @@ export default function ListaDados({ titulo, itens = [], campos = [] }) {
           </div>
         ))}
       </div>
-      {itens.length === 0 && <p>Nenhum registro encontrado.</p>}
+      {data.length === 0 && <p>Nenhum registro encontrado.</p>}
     </div>
   );
 }

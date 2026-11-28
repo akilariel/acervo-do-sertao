@@ -23,6 +23,7 @@ export default function Navbar() {
       <Link href="/autores">Autores</Link>
       <Link href="/epocas">Épocas</Link>
       <Link href="/colecoes">Coleções</Link>
+      <Link href="/favoritos">Favoritos</Link>
       {user ? (
         <button onClick={sair}>Sair</button>
       ) : (
