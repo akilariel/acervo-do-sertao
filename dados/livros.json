@@ -31,6 +31,70 @@
       "link": "https://www.gutenberg.org/",
       "capa": "",
       "descricao": "Um dos primeiros romances a retratar o drama da seca no Nordeste."
+    },
+    {
+      "titulo": "São Bernardo",
+      "autor": "Graciliano Ramos",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "",
+      "descricao": "A história de Paulo Honório, fazendeiro duro e ambicioso do sertão de Alagoas, contada por ele mesmo."
+    },
+    {
+      "titulo": "Os Sertões",
+      "autor": "Euclides da Cunha",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "",
+      "descricao": "Relato da Guerra de Canudos que mistura ciência, história e literatura para retratar a terra e o homem do sertão."
+    },
+    {
+      "titulo": "O Sertanejo",
+      "autor": "José de Alencar",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "",
+      "descricao": "Romance ambientado no sertão cearense, com o vaqueiro Arnaldo como herói."
+    },
+    {
+      "titulo": "O Cabeleira",
+      "autor": "Franklin Távora",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "",
+      "descricao": "Considerado um dos primeiros romances regionalistas do Nordeste, baseado na história de um famoso cangaceiro pernambucano."
+    },
+    {
+      "titulo": "Espumas Flutuantes",
+      "autor": "Castro Alves",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "",
+      "descricao": "Único livro publicado em vida pelo poeta baiano, com poemas líricos e versos contra a escravidão."
+    },
+    {
+      "titulo": "Eu",
+      "autor": "Augusto dos Anjos",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "",
+      "descricao": "Livro do poeta paraibano, de linguagem ousada e visão pessimista da vida e da morte."
+    },
+    {
+      "titulo": "O Cavalo que Defecava Dinheiro",
+      "autor": "Leandro Gomes de Barros",
+      "categoria": "Literatura de Cordel",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "",
+      "descricao": "Clássico do cordel nordestino, uma história bem-humorada sobre esperteza e ganância."
+    },
+    {
+      "titulo": "A Vida de Pedro Cem",
+      "autor": "Leandro Gomes de Barros",
+      "categoria": "Literatura de Cordel",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "",
+      "descricao": "Folheto popular de um dos maiores nomes do cordel, cheio de humor e lição de vida."
     }
   ]
 }
