@@ -311,3 +311,9 @@ button:hover,
 .perigo:hover {
   background: #7a1f1f;
 }
+
+.descricao {
+  margin: 16px 0 20px;
+  line-height: 1.7;
+  max-width: 60ch;
+}
