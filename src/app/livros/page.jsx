@@ -21,8 +21,14 @@ export default function Livros() {
     onSuccess: () => queryClient.invalidateQueries({ queryKey: ["livros"] }),
   });
 
+  // Tira acentos e maiúsculas: "sertao" encontra "Sertões", "romance" encontra "Romance de 30"
+  const normalizar = (texto = "") =>
+    texto.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
   const livrosFiltrados = livros.filter((livro) =>
-    `${livro.titulo} ${livro.autor}`.toLowerCase().includes(busca.toLowerCase())
+    normalizar(
+      [livro.titulo, livro.autor, livro.categoria, livro.descricao].join(" ")
+    ).includes(normalizar(busca.trim()))
   );
 
   return (
@@ -30,7 +36,7 @@ export default function Livros() {
       <h1>Livros</h1>
       <input
         className="busca"
-        placeholder="Buscar por título ou autor..."
+        placeholder="Buscar por título, autor, categoria ou descrição..."
         value={busca}
         onChange={(e) => setBusca(e.target.value)}
       />
