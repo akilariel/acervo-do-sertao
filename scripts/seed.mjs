@@ -32,10 +32,12 @@ for (const [classe, arquivo] of Object.entries(arquivos)) {
     fs.readFileSync(`dados/${arquivo}.json`, "utf8")
   ).results;
 
-  const total = await new Parse.Query(classe).count({ useMasterKey: true });
-  if (total > 0) {
-    console.log(`${classe}: já tem ${total} registros, pulando.`);
-    continue;
+  const antigos = await new Parse.Query(classe)
+    .limit(1000)
+    .find({ useMasterKey: true });
+
+  if (antigos.length > 0) {
+    await Parse.Object.destroyAll(antigos, { useMasterKey: true });
   }
 
   const objetos = itens.map((item) => new Parse.Object(classe).set(item));

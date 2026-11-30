@@ -2,21 +2,141 @@
   "results": [
     {
       "nome": "Graciliano Ramos",
-      "nacionalidade": "Brasileira",
+      "nacionalidade": "Brasileira (Alagoas)",
       "nascimento": "1892",
-      "bio": "Um dos maiores nomes do Romance de 30. Autor de Vidas Secas."
+      "bio": "Escritor alagoano e um dos maiores nomes do Romance de 30. Retratou com linguagem enxuta a vida e as injustiças no sertão."
     },
     {
       "nome": "Rachel de Queiroz",
-      "nacionalidade": "Brasileira",
+      "nacionalidade": "Brasileira (Ceará)",
       "nascimento": "1910",
-      "bio": "Primeira mulher a entrar na Academia Brasileira de Letras. Autora de O Quinze."
+      "bio": "Escritora cearense e primeira mulher a entrar na Academia Brasileira de Letras. Autora de O Quinze e Memorial de Maria Moura."
     },
     {
       "nome": "José Lins do Rego",
-      "nacionalidade": "Brasileira",
+      "nacionalidade": "Brasileira (Paraíba)",
       "nascimento": "1901",
-      "bio": "Romancista paraibano, autor do Ciclo da Cana-de-Açúcar."
+      "bio": "Romancista paraibano, autor do Ciclo da Cana-de-Açúcar e retratista da decadência dos engenhos nordestinos."
+    },
+    {
+      "nome": "Jorge Amado",
+      "nacionalidade": "Brasileira (Bahia)",
+      "nascimento": "1912",
+      "bio": "Um dos escritores brasileiros mais traduzidos do mundo, retratou o povo baiano, as terras do cacau e o sertão."
+    },
+    {
+      "nome": "Ariano Suassuna",
+      "nacionalidade": "Brasileira (Paraíba)",
+      "nascimento": "1927",
+      "bio": "Dramaturgo, romancista e idealizador do Movimento Armorial, unindo teatro erudito e tradição popular sertaneja."
+    },
+    {
+      "nome": "João Cabral de Melo Neto",
+      "nacionalidade": "Brasileira (Pernambuco)",
+      "nascimento": "1920",
+      "bio": "Poeta pernambucano conhecido pelo rigor formal e pela denúncia social em obras como Morte e Vida Severina."
+    },
+    {
+      "nome": "José Américo de Almeida",
+      "nacionalidade": "Brasileira (Paraíba)",
+      "nascimento": "1887",
+      "bio": "Escritor e político paraibano, considerado o marco inicial do Romance de 30 com A Bagaceira."
+    },
+    {
+      "nome": "Euclides da Cunha",
+      "nacionalidade": "Brasileira (Rio de Janeiro)",
+      "nascimento": "1866",
+      "bio": "Escritor e jornalista que imortalizou a paisagem da caatinga e a Guerra de Canudos em Os Sertões."
+    },
+    {
+      "nome": "José de Alencar",
+      "nacionalidade": "Brasileira (Ceará)",
+      "nascimento": "1829",
+      "bio": "Romancista cearense, principal nome do Romantismo brasileiro e autor de obras regionalistas ambientadas no Ceará."
+    },
+    {
+      "nome": "Castro Alves",
+      "nacionalidade": "Brasileira (Bahia)",
+      "nascimento": "1847",
+      "bio": "Poeta baiano conhecido como o Poeta dos Escravos, destaque da poesia social e lírica do século XIX."
+    },
+    {
+      "nome": "Augusto dos Anjos",
+      "nacionalidade": "Brasileira (Paraíba)",
+      "nascimento": "1884",
+      "bio": "Poeta paraibano de estilo único no Pré-Modernismo brasileiro, célebre pelo livro Eu."
+    },
+    {
+      "nome": "Leandro Gomes de Barros",
+      "nacionalidade": "Brasileira (Paraíba)",
+      "nascimento": "1865",
+      "bio": "Poeta paraibano considerado o patriarca da literatura de cordel nordestina, autor de centenas de folhetos."
+    },
+    {
+      "nome": "Patativa do Assaré",
+      "nacionalidade": "Brasileira (Ceará)",
+      "nascimento": "1909",
+      "bio": "Poeta popular, cantor e improvisador cearense, uma das maiores vozes da cultura camponesa do sertão."
+    },
+    {
+      "nome": "Franklin Távora",
+      "nacionalidade": "Brasileira (Ceará)",
+      "nascimento": "1842",
+      "bio": "Romancista e jornalista cearense, defensor da Literatura do Norte e pioneiro do romance regionalista nordestino."
+    },
+    {
+      "nome": "Rodolfo Teófilo",
+      "nacionalidade": "Brasileira (Bahia / Ceará)",
+      "nascimento": "1853",
+      "bio": "Escritor e farmacêutico radicado no Ceará, documentou em romances as grandes secas do final do século XIX."
+    },
+    {
+      "nome": "Domingos Olímpio",
+      "nacionalidade": "Brasileira (Ceará)",
+      "nascimento": "1851",
+      "bio": "Jornalista e escritor cearense de Sobral, consagrado pelo romance naturalista-regionalista Luzia-Homem."
+    },
+    {
+      "nome": "Oliveira Paiva",
+      "nacionalidade": "Brasileira (Ceará)",
+      "nascimento": "1861",
+      "bio": "Escritor cearense participante da Padaria Espiritual, autor do clássico sertanejo Dona Guidinha do Poço."
+    },
+    {
+      "nome": "Gustavo Barroso",
+      "nacionalidade": "Brasileira (Ceará)",
+      "nascimento": "1888",
+      "bio": "Escritor e folclorista cearense, estudioso das tradições sertanejas, do cangaço e do cancioneiro popular."
+    },
+    {
+      "nome": "Adonias Filho",
+      "nacionalidade": "Brasileira (Bahia)",
+      "nascimento": "1915",
+      "bio": "Romancista baiano que retratou com densidade dramática o sertão e a região cacaueira do sul da Bahia."
+    },
+    {
+      "nome": "Aluísio Azevedo",
+      "nacionalidade": "Brasileira (Maranhão)",
+      "nascimento": "1857",
+      "bio": "Romancista maranhense introdutor do Naturalismo no Brasil com O Mulato e O Cortiço."
+    },
+    {
+      "nome": "Gonçalves Dias",
+      "nacionalidade": "Brasileira (Maranhão)",
+      "nascimento": "1823",
+      "bio": "Poeta maranhense do Romantismo brasileiro, autor da célebre Canção do Exílio e de poemas indianistas."
+    },
+    {
+      "nome": "Manuel Bandeira",
+      "nacionalidade": "Brasileira (Pernambuco)",
+      "nascimento": "1886",
+      "bio": "Poeta pernambucano fundamental do Modernismo, autor de poemas memoráveis sobre a infância no Recife."
+    },
+    {
+      "nome": "João Guimarães Rosa",
+      "nacionalidade": "Brasileira (Minas Gerais)",
+      "nascimento": "1908",
+      "bio": "Escritor e diplomata que reinventou a linguagem literária brasileira para narrar a imensidão e os mistérios do sertão."
     }
   ]
 }

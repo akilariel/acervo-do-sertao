@@ -1,9 +1,13 @@
 {
   "results": [
     { "nome": "Romance de 30" },
-    { "nome": "Literatura de Cordel" },
     { "nome": "Regionalismo" },
+    { "nome": "Literatura de Cordel" },
     { "nome": "Poesia" },
-    { "nome": "Crônica" }
+    { "nome": "Crônica" },
+    { "nome": "Romantismo" },
+    { "nome": "Teatro" },
+    { "nome": "Contos" },
+    { "nome": "Realismo e Naturalismo" }
   ]
 }

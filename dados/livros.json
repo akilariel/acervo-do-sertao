@@ -4,33 +4,801 @@
       "titulo": "Vidas Secas",
       "autor": "Graciliano Ramos",
       "categoria": "Romance de 30",
-      "link": "https://www.gutenberg.org/",
-      "capa": "",
-      "descricao": "A trajetória de uma família de retirantes no sertão nordestino."
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/e8/87/c4/e887c46b-1667-f417-d73e-142ae964d65e/1043123569.jpg/400x600bb.jpg",
+      "descricao": "A trajetória de Fabiano, Sinhá Vitória, seus dois filhos e a cachorra Baleia fugindo da seca no sertão."
+    },
+    {
+      "titulo": "São Bernardo",
+      "autor": "Graciliano Ramos",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/d3/d3/43/d3d3431c-e834-5033-f0fe-0ccc9aa4f7a1/1043123676.jpg/400x600bb.jpg",
+      "descricao": "A história de Paulo Honório, fazendeiro duro e ambicioso do interior de Alagoas, narrada por ele mesmo."
+    },
+    {
+      "titulo": "Angústia",
+      "autor": "Graciliano Ramos",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/5a/6a/72/5a6a7258-f275-cd91-3f93-6135754244a7/1043124187.jpg/400x600bb.jpg",
+      "descricao": "Romance psicológico ambientado em Maceió que acompanha as memórias sertanejas e a inquietação de Luís da Silva."
+    },
+    {
+      "titulo": "Caetés",
+      "autor": "Graciliano Ramos",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/45/09/8a/45098abd-2add-1b50-d695-b5e1ddbfd296/1030900896.jpg/400x600bb.jpg",
+      "descricao": "Romance de estreia do autor, retratando o cotidiano provinciano de Palmeira dos Índios, em Alagoas."
+    },
+    {
+      "titulo": "Infância",
+      "autor": "Graciliano Ramos",
+      "categoria": "Crônica",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/79/d2/28/79d228d6-94d2-6580-9b9b-df6cb641dce1/1031155201.jpg/400x600bb.jpg",
+      "descricao": "Memórias dos primeiros anos de vida do escritor entre Alagoas e o sertão pernambucano."
+    },
+    {
+      "titulo": "Insônia",
+      "autor": "Graciliano Ramos",
+      "categoria": "Contos",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/37/c6/02/37c60218-5e2a-d1f7-724d-e3ba1a905136/1043124898.jpg/400x600bb.jpg",
+      "descricao": "Coletânea de contos introspectivos e secos sobre angústia humana e desigualdade."
     },
     {
       "titulo": "O Quinze",
       "autor": "Rachel de Queiroz",
       "categoria": "Romance de 30",
-      "link": "https://www.gutenberg.org/",
-      "capa": "",
-      "descricao": "Romance sobre a grande seca de 1915 no Ceará."
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/8960570-L.jpg",
+      "descricao": "Romance marcante sobre os dramas humanos e sociais da grande seca de 1915 no Ceará."
+    },
+    {
+      "titulo": "João Miguel",
+      "autor": "Rachel de Queiroz",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/00/3b/63/003b6330-fd78-da97-80c7-7a4d7717878f/1037104336.jpg/400x600bb.jpg",
+      "descricao": "A prisão e o cotidiano de um trabalhador humilde em uma cadeia do interior cearense."
+    },
+    {
+      "titulo": "Caminho de Pedras",
+      "autor": "Rachel de Queiroz",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/ae/48/3e/ae483e17-1d20-e532-cd12-e6be5767624b/1044253415.jpg/400x600bb.jpg",
+      "descricao": "Narrativa política e afetiva ambientada em Fortaleza durante os anos 1930."
+    },
+    {
+      "titulo": "As Três Marias",
+      "autor": "Rachel de Queiroz",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/1b/17/61/1b17619c-3ac2-dc8e-d625-0b934f899e44/1024840231.jpg/400x600bb.jpg",
+      "descricao": "A amizade e os destinos de três jovens que estudam juntas em um internato de Fortaleza."
+    },
+    {
+      "titulo": "Memorial de Maria Moura",
+      "autor": "Rachel de Queiroz",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/1b/33/40/1b3340cb-e702-e80d-6a49-4fc19ea750d4/1022047714.jpg/400x600bb.jpg",
+      "descricao": "Saga épica de uma mulher forte que lidera seu próprio bando no sertão nordestino do século XIX."
     },
     {
       "titulo": "Menino de Engenho",
       "autor": "José Lins do Rego",
       "categoria": "Regionalismo",
-      "link": "https://www.gutenberg.org/",
-      "capa": "",
-      "descricao": "Memórias da infância no engenho de açúcar da Paraíba."
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/25/ca/3b/25ca3bf2-e82d-3925-9d6f-b3337eeac90b/1032044313.jpg/400x600bb.jpg",
+      "descricao": "Memórias da infância de Carlinhos no engenho Santa Rosa, no interior da Paraíba."
+    },
+    {
+      "titulo": "Doidinho",
+      "autor": "José Lins do Rego",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/f4/79/3f/f4793f62-c7a3-3441-cbde-3a21db98324a/1032457689.jpg/400x600bb.jpg",
+      "descricao": "Continuação da trajetória de Carlinhos, agora enfrentando a rígida disciplina de um colégio interno."
+    },
+    {
+      "titulo": "Bangüê",
+      "autor": "José Lins do Rego",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/31/70/82/31708223-8edc-292e-e10a-7952fbddd0c4/1034090884.jpg/400x600bb.jpg",
+      "descricao": "O retorno do protagonista formado ao engenho e o choque com a decadência da produção artesanal."
+    },
+    {
+      "titulo": "Usina",
+      "autor": "José Lins do Rego",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/ce/a5/01/cea50176-5536-c48b-d353-392e83f18744/1034963387.jpg/400x600bb.jpg",
+      "descricao": "A modernização açucareira que engole os antigos engenhos tradicionais da várzea paraibana."
+    },
+    {
+      "titulo": "Fogo Morto",
+      "autor": "José Lins do Rego",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/d3/23/c6/d323c615-50f3-dc6d-8b92-f91ed126eefd/1033171388.jpg/400x600bb.jpg",
+      "descricao": "Obra-prima que retrata o orgulho e a ruína do mestre José Amaro e do coronel Lula de Holanda."
+    },
+    {
+      "titulo": "Pedra Bonita",
+      "autor": "José Lins do Rego",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/e9/14/14/e9141470-db10-5d6e-371b-57c26bf05c40/1037493945.jpg/400x600bb.jpg",
+      "descricao": "Romance inspirado no fanatismo místico e nas disputas do sertão pernambucano."
+    },
+    {
+      "titulo": "Cangaceiros",
+      "autor": "José Lins do Rego",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/77/3e/ca/773eca8b-a481-da59-1775-04d60bc29e34/1038661433.jpg/400x600bb.jpg",
+      "descricao": "Retrato da violência, da fé e dos dramas familiares marcados pelo cangaço no sertão."
+    },
+    {
+      "titulo": "Capitães da Areia",
+      "autor": "Jorge Amado",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/00/61/1b/00611baf-c3c3-b91b-0674-a6d428e4dfbe/1013925993.jpg/400x600bb.jpg",
+      "descricao": "O cotidiano de um grupo de meninos abandonados que vivem num trapiche em Salvador."
+    },
+    {
+      "titulo": "Terras do Sem-Fim",
+      "autor": "Jorge Amado",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication69/v4/5b/69/8c/5b698ca0-253f-a7c5-0382-a182611451ce/1013938285.jpg/400x600bb.jpg",
+      "descricao": "A sangrenta disputa entre coronéis pela conquista das matas para o plantio de cacau no sul da Bahia."
+    },
+    {
+      "titulo": "Seara Vermelha",
+      "autor": "Jorge Amado",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/dd/a6/49/dda649f5-4800-5219-37d8-d132349dbc57/1013938798.jpg/400x600bb.jpg",
+      "descricao": "A penosa travessia de camponeses expulsos da terra atravessando a caatinga rumo ao Sudeste."
+    },
+    {
+      "titulo": "Cacau",
+      "autor": "Jorge Amado",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication69/v4/a3/d7/9a/a3d79a29-0867-6494-0092-f41b58b4b373/1013932437.jpg/400x600bb.jpg",
+      "descricao": "Relato da dura vida dos trabalhadores alugados nas fazendas cacaueiras de Ilhéus."
+    },
+    {
+      "titulo": "Suor",
+      "autor": "Jorge Amado",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/30/a9/b2/30a9b2bc-a66a-6079-2be3-3fd30b274628/1013929870.jpg/400x600bb.jpg",
+      "descricao": "Retrato coletivo dos moradores pobres de um casarão na Ladeira do Pelourinho, em Salvador."
+    },
+    {
+      "titulo": "São Jorge dos Ilhéus",
+      "autor": "Jorge Amado",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication69/v4/8e/e3/1f/8ee31f29-4116-61e0-c804-b695522badbf/1013932197.jpg/400x600bb.jpg",
+      "descricao": "A transição do domínio dos antigos coronéis para os grandes exportadores de cacau."
+    },
+    {
+      "titulo": "Auto da Compadecida",
+      "autor": "Ariano Suassuna",
+      "categoria": "Teatro",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/94/d7/57/94d757af-4f15-bbee-c917-9e67e83765b4/1024800441.jpg/400x600bb.jpg",
+      "descricao": "Comédia teatral baseada em folhetos de cordel que acompanha as aventuras de João Grilo e Chicó."
+    },
+    {
+      "titulo": "O Santo e a Porca",
+      "autor": "Ariano Suassuna",
+      "categoria": "Teatro",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/a9/36/c9/a936c904-7272-54a6-5270-217089382e9b/1026941813.jpg/400x600bb.jpg",
+      "descricao": "Peça nordestina sobre o avarento Euricão Árabe e sua devoção a Santo Antônio."
+    },
+    {
+      "titulo": "Romance d'A Pedra do Reino",
+      "autor": "Ariano Suassuna",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/0f/81/f7/0f81f7d1-d493-7e0d-e7a7-18dbcf26f0c7/1034869568.jpg/400x600bb.jpg",
+      "descricao": "Epopéia sertaneja e armorial narrada por Quaderna no interior da Paraíba."
+    },
+    {
+      "titulo": "A Pena e a Lei",
+      "autor": "Ariano Suassuna",
+      "categoria": "Teatro",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/b4/ab/5e/b4ab5e28-1692-34ad-cf42-d5a696a747a8/1028788279.jpg/400x600bb.jpg",
+      "descricao": "Peça em três atos que mistura mamulengo, justiça terrena e julgamento celestial."
+    },
+    {
+      "titulo": "Farsa da Boa Preguiça",
+      "autor": "Ariano Suassuna",
+      "categoria": "Teatro",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/55/90/79/559079a4-24a4-1284-0111-6ca0dbacc8e5/1031813965.jpg/400x600bb.jpg",
+      "descricao": "Comédia em versos protagonizada pelo poeta popular Joaquim Simão no sertão."
+    },
+    {
+      "titulo": "Morte e Vida Severina",
+      "autor": "João Cabral de Melo Neto",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication127/v4/40/f7/67/40f76787-756a-8599-c16e-63d93bd15e8e/1018745263.jpg/400x600bb.jpg",
+      "descricao": "Auto de Natal pernambucano que acompanha a caminhada do retirante Severino rumo ao litoral."
+    },
+    {
+      "titulo": "O Cão sem Plumas",
+      "autor": "João Cabral de Melo Neto",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/4920577-L.jpg",
+      "descricao": "Poema denso sobre o rio Capibaribe e a população ribeirinha do Recife."
+    },
+    {
+      "titulo": "Tutaméia",
+      "autor": "João Guimarães Rosa",
+      "categoria": "Contos",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/20/d2/19/20d2195a-0f5e-1ecb-7d69-bf3a7edf5beb/1035430980.jpg/400x600bb.jpg",
+      "descricao": "Quarenta estórias curtas e quatro prefácios repletos de provérbios e invenção verbal sertaneja."
+    },
+    {
+      "titulo": "Educação pela Pedra",
+      "autor": "João Cabral de Melo Neto",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/a4/ff/7e/a4ff7e10-462a-c7de-f551-66cfde87ee66/1031592395.jpg/400x600bb.jpg",
+      "descricao": "Livro de poemas construídos com precisão geométrica sobre paisagens e temas de Pernambuco."
+    },
+    {
+      "titulo": "Auto do Frade",
+      "autor": "João Cabral de Melo Neto",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication127/v4/f7/31/6c/f7316c02-8d94-8620-9435-8b53b70140e8/1018746774.jpg/400x600bb.jpg",
+      "descricao": "Poema dramático sobre os últimos momentos de Frei Caneca no Recife de 1825."
     },
     {
       "titulo": "A Bagaceira",
       "autor": "José Américo de Almeida",
       "categoria": "Romance de 30",
-      "link": "https://www.gutenberg.org/",
-      "capa": "",
-      "descricao": "Um dos primeiros romances a retratar o drama da seca no Nordeste."
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/8a/45/77/8a4577bd-c2a9-f0db-f30c-38fcf68ad8d7/9788503013154.jpg/400x600bb.jpg",
+      "descricao": "Marco inicial do regionalismo de 1930, retratando a chegada de retirantes do sertão ao engenho."
+    },
+    {
+      "titulo": "O Boqueirão",
+      "autor": "José Américo de Almeida",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://archive.org/services/img/unset0000unse_h6f9",
+      "descricao": "Romance sobre as esperanças e os conflitos em torno da construção de açudes no sertão paraibano."
+    },
+    {
+      "titulo": "Memórias do Cárcere",
+      "autor": "Graciliano Ramos",
+      "categoria": "Crônica",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Relato memorialístico contundente de Graciliano Ramos sobre a prisão política durante o Estado Novo.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/b8/fb/2e/b8fb2e3c-d32f-f73a-9370-fb1e63670590/1043124690.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Os Sertões",
+      "autor": "Euclides da Cunha",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication18/v4/f6/0a/d8/f60ad8e1-23ae-05e0-2f81-0c64435c3cdc/9788574341002.jpg/400x600bb.jpg",
+      "descricao": "Obra monumental dividida em A Terra, O Homem e A Luta, sobre a Guerra de Canudos na Bahia."
+    },
+    {
+      "titulo": "Contrastes e Confrontos",
+      "autor": "Euclides da Cunha",
+      "categoria": "Crônica",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2f/92/3b/2f923b4a-1e9d-c482-f78a-bb96e4ed9818/Default.jpg/400x600bb.jpg",
+      "descricao": "Coletânea de artigos e ensaios históricos sobre o interior brasileiro e a formação nacional."
+    },
+    {
+      "titulo": "À Margem da História",
+      "autor": "Euclides da Cunha",
+      "categoria": "Crônica",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/29/27/b9/2927b9b4-be6b-a631-5532-f7ea0b690369/Default.jpg/400x600bb.jpg",
+      "descricao": "Ensaios póstumos sobre os sertanejos migrados para a Amazônia e questões sociais brasileiras."
+    },
+    {
+      "titulo": "O Sertanejo",
+      "autor": "José de Alencar",
+      "categoria": "Romantismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication30/v4/1c/3a/78/1c3a786f-1c26-534e-2ba6-9c97ebcb1912/cover.jpg/400x600bb.jpg",
+      "descricao": "Romance ambientado no sertão de Quixeramobim no século XVIII, protagonizado pelo vaqueiro Arnaldo."
+    },
+    {
+      "titulo": "Iracema",
+      "autor": "José de Alencar",
+      "categoria": "Romantismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/88/9f/ca/889fca85-5c38-f3bf-9051-fd103311e034/cover_4.jpg/400x600bb.jpg",
+      "descricao": "Lenda poética das origens do Ceará através do amor entre a índia tabajara e o guerreiro Martim."
+    },
+    {
+      "titulo": "Ubirajara",
+      "autor": "José de Alencar",
+      "categoria": "Romantismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/11934587-L.jpg",
+      "descricao": "Narrativa indianista sobre a honra e os costumes dos povos originários antes da colonização."
+    },
+    {
+      "titulo": "O Guarani",
+      "autor": "José de Alencar",
+      "categoria": "Romantismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/a1/9b/15/a19b15f1-b345-1529-d660-5f0621e78665/1042345239.jpg/400x600bb.jpg",
+      "descricao": "Clássico do romantismo brasileiro sobre a lealdade de Peri a Ceci no interior colonial."
+    },
+    {
+      "titulo": "Espumas Flutuantes",
+      "autor": "Castro Alves",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/fa/09/c8/fa09c80d-de51-5476-e759-f1db76223784/cover-image.jpg/400x600bb.jpg",
+      "descricao": "Único livro publicado em vida pelo poeta baiano, unindo lirismo amoroso e condoreirismo."
+    },
+    {
+      "titulo": "Os Escravos",
+      "autor": "Castro Alves",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/4019248-L.jpg",
+      "descricao": "Poemas combativos pela abolição da escravatura, incluindo Vozes d'África e O Navio Negreiro."
+    },
+    {
+      "titulo": "A Cachoeira de Paulo Afonso",
+      "autor": "Castro Alves",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/ed/68/93/ed689356-457c-b796-7260-2f2a728f3657/Default.jpg/400x600bb.jpg",
+      "descricao": "Poema narrativo ambientado às margens do rio São Francisco denunciando a opressão escravocrata."
+    },
+    {
+      "titulo": "Gonzaga ou a Revolução de Minas",
+      "autor": "Castro Alves",
+      "categoria": "Teatro",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://archive.org/services/img/3569072",
+      "descricao": "Drama histórico exaltando a liberdade e a luta contra a tirania colonial."
+    },
+    {
+      "titulo": "Eu",
+      "autor": "Augusto dos Anjos",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/13158150-L.jpg",
+      "descricao": "Obra singular do poeta paraibano que funde vocabulário científico, angústia cósmica e sonoridade intensa."
+    },
+    {
+      "titulo": "Outras Poesias",
+      "autor": "Augusto dos Anjos",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/13158150-L.jpg",
+      "descricao": "Poemas reunidos postumamente que ampliam o universo lírico e filosófico das lembranças do engenho Pau d'Arco."
+    },
+    {
+      "titulo": "Alexandre e Outros Heróis",
+      "autor": "Graciliano Ramos",
+      "categoria": "Contos",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Causos sertanejos cheios de imaginação popular contados por Alexandre no interior nordestino.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/df/2d/ec/df2dec19-fd8e-22e1-5f6b-0adb7bc901b8/1030900912.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Viventes das Alagoas",
+      "autor": "Graciliano Ramos",
+      "categoria": "Crônica",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Crônicas e quadros sobre os costumes, as feiras e o povo do interior de Alagoas.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/b7/77/d6/b777d6a1-7a4e-5e6d-37cf-86fc218cb577/1031631730.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "O Cachorro dos Mortos",
+      "autor": "Leandro Gomes de Barros",
+      "categoria": "Literatura de Cordel",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Leandro_Gomes_de_Barros_-_O_cachorro_dos_mortos%3B_Recorda%C3%A7%C3%B5es_%281919%29.pdf/page1-500px-Leandro_Gomes_de_Barros_-_O_cachorro_dos_mortos%3B_Recorda%C3%A7%C3%B5es_%281919%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "descricao": "Narrativa comovente em sextilhas sobre a fidelidade de um cão que desmascara um crime no sertão."
+    },
+    {
+      "titulo": "Juvenal e o Dragão",
+      "autor": "Leandro Gomes de Barros",
+      "categoria": "Literatura de Cordel",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Leandro_Gomes_de_Barros_-_Hist%C3%B3ria_de_Juvenal_e_o_Drag%C3%A3o_%281910%29.pdf/page1-500px-Leandro_Gomes_de_Barros_-_Hist%C3%B3ria_de_Juvenal_e_o_Drag%C3%A3o_%281910%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "descricao": "Conto maravilhoso em versos de cordel sobre coragem, encantamento e justiça."
+    },
+    {
+      "titulo": "Dôra, Doralina",
+      "autor": "Rachel de Queiroz",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Romance narrado por Dôra entre a fazenda Soledade no sertão cearense, o teatro mambembe e o rio São Francisco.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/5a/d2/5a/5ad25a61-77f5-a092-d141-ffb559dcad98/1032457705.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "O Galo de Ouro",
+      "autor": "Rachel de Queiroz",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Folhetim ambientado nos subúrbios e tradições populares, marcado por dramas familiares e paixões.",
+      "capa": "https://archive.org/services/img/ogalodeouro0000quei"
+    },
+    {
+      "titulo": "Inspiração Nordestina",
+      "autor": "Patativa do Assaré",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/7a/b7/c1/7ab7c117-4ed7-9fe1-99af-3d069e71a99e/1037360904.jpg/400x600bb.jpg",
+      "descricao": "Primeiro livro de Patativa, reunindo poemas sobre o trabalho na roça, os pássaros e o sertão do Cariri."
+    },
+    {
+      "titulo": "Moleque Ricardo",
+      "autor": "José Lins do Rego",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "A saída do jovem Ricardo do engenho paraibano para enfrentar a dura vida operária no Recife.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/80/be/ad/80bead1e-770e-4411-796b-84bb5b8feea7/1040529412.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Ispinho e Fulô",
+      "autor": "Patativa do Assaré",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/13527508-L.jpg",
+      "descricao": "Versos que alternam as dores da seca e a beleza singela do cotidiano sertanejo."
+    },
+    {
+      "titulo": "Aqui Tem Coisa",
+      "autor": "Patativa do Assaré",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/e4/20/44/e42044ae-f1a8-c947-de75-8d00010763c5/1037360938.jpg/400x600bb.jpg",
+      "descricao": "Poemas populares repletos de humor, crítica social e oralidade cearense."
+    },
+    {
+      "titulo": "Pureza",
+      "autor": "José Lins do Rego",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Romance intimista passado numa pequena estação ferroviária cercada pela mata nordestina.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/49/c3/a3/49c3a3a1-7129-dd43-43ce-2214d404ceb6/1044072187.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Riacho Doce",
+      "autor": "José Lins do Rego",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "O encontro dramático de uma estrangeira com a cultura e a natureza do litoral de Alagoas.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/d3/3c/2a/d33c2a87-c447-e759-25f8-16eb03121a84/1035377686.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Lucíola",
+      "autor": "José de Alencar",
+      "categoria": "Romantismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/eb/20/b1/eb20b15f-38e2-f3f9-8454-b2439795eb8e/9788562069666_cover.jpg/400x600bb.jpg",
+      "descricao": "Romance de José de Alencar que denuncia a hipocrisia moral da sociedade oitocentista."
+    },
+    {
+      "titulo": "Água-Mãe",
+      "autor": "José Lins do Rego",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Narrativa mística e dramática em torno de uma casa assombrada à beira da lagoa.",
+      "capa": "https://covers.openlibrary.org/b/id/3842080-L.jpg"
+    },
+    {
+      "titulo": "Gabriela, Cravo e Canela",
+      "autor": "Jorge Amado",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Crônica da modernização de Ilhéus na década de 1920 e da chegada da retirante sertaneja Gabriela.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/55/ee/5c/55ee5ceb-f620-476e-03cb-e917c3f10dad/1013930613.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "O Cabeleira",
+      "autor": "Franklin Távora",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/a5/d3/5b/a5d35b38-c00e-0753-fb25-107881c8b8cc/9789898721143.jpg/400x600bb.jpg",
+      "descricao": "Romance histórico pioneiro inspirado na trajetória do temido bandoleiro pernambucano do século XVIII."
+    },
+    {
+      "titulo": "O Matuto",
+      "autor": "Franklin Távora",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/1e/8a/fd/1e8afd12-0c65-d189-6916-5c63d4793d35/Default.jpg/400x600bb.jpg",
+      "descricao": "Crônica romanesca sobre a Guerra dos Mascates e os costumes rurais de Pernambuco."
+    },
+    {
+      "titulo": "Lourenço",
+      "autor": "Franklin Távora",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/bb/f3/82/bbf38285-45cc-8163-d199-b10a7bbcc579/Default.jpg/400x600bb.jpg",
+      "descricao": "Continuação do painel histórico pernambucano exaltando o espírito nativista do interior."
+    },
+    {
+      "titulo": "Um Casamento no Arrabalde",
+      "autor": "Franklin Távora",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Um_casamento_no_arrabalde-_historia_do_tempo_em_estylo_de_casa.pdf/page1-500px-Um_casamento_no_arrabalde-_historia_do_tempo_em_estylo_de_casa.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "descricao": "Retrato bem-humorado dos costumes familiares nos arredores do Recife oitocentista."
+    },
+    {
+      "titulo": "A Fome",
+      "autor": "Rodolfo Teófilo",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b2/83/85/b283859d-2c03-028e-b79d-0a95e13ea55d/1062837321.jpg/400x600bb.jpg",
+      "descricao": "Romance documental impressionante sobre o êxodo de famílias durante a terrível seca de 1877 no Ceará."
+    },
+    {
+      "titulo": "Tieta do Agreste",
+      "autor": "Jorge Amado",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "O retorno triunfal de Tieta a Santana do Agreste após ter sido expulsa da cidade na juventude.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication69/v4/24/71/11/2471119c-269d-07a6-b869-376db0fd5347/1013930175.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Mar Morto",
+      "autor": "Jorge Amado",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Romance lírico sobre a vida, o amor e o destino dos mestres de saveiro no cais da Bahia.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication69/v4/81/24/1a/81241a94-a08c-9d64-ce43-f0da7b840e80/1013931728.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Jubiabá",
+      "autor": "Jorge Amado",
+      "categoria": "Romance de 30",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "A trajetória de Antônio Balduíno nas ruas, no cais e nas plantações de fumo da Bahia.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a4/fb/2d/a4fb2d06-0b15-75ff-7989-bced84c5c69d/1052123260.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Luzia-Homem",
+      "autor": "Domingos Olímpio",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/2b/be/11/2bbe1147-cc60-6179-82bf-ef2db4c4a01f/Domingos_Oli_mpio_Luzia.jpg/400x600bb.jpg",
+      "descricao": "Clássico ambientado em Sobral durante a seca de 1878, protagonizado por uma retirante de força extraordinária."
+    },
+    {
+      "titulo": "Tenda dos Milagres",
+      "autor": "Jorge Amado",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Homenagem à cultura popular afro-baiana através da figura do mestre Pedro Archanjo no Pelourinho.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/38/48/87/38488704-9503-5280-ea32-5e46d9252448/1013935604.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Dona Guidinha do Poço",
+      "autor": "Oliveira Paiva",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/e9/9e/50/e99e502e-11d1-435d-fbac-b22f0e8ede4b/9788582651797.jpg/400x600bb.jpg",
+      "descricao": "Obra-prima póstuma do regionalismo cearense sobre paixão, mando e tragédia numa fazenda de Quixeramobim."
+    },
+    {
+      "titulo": "A Afilhada",
+      "autor": "Oliveira Paiva",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/5d/9f/24/5d9f2472-9ae7-2849-6c0f-eefbce961db8/Default.jpg/400x600bb.jpg",
+      "descricao": "Romance de observação social que contrasta o ambiente rural cearense e a vida em Fortaleza."
+    },
+    {
+      "titulo": "Tocaia Grande",
+      "autor": "Jorge Amado",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "O nascimento de um povoado no sertão das matas do cacau erguido por jagunços, tropeiros e retirantes.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/3f/6b/52/3f6b52e3-4c59-1ece-2084-fbaf4614397a/1013930761.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Teresa Batista Cansada de Guerra",
+      "autor": "Jorge Amado",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "A história de resistência e coragem de uma mulher sertaneja diante da violência no interior baiano.",
+      "capa": "https://covers.openlibrary.org/b/id/3344381-L.jpg"
+    },
+    {
+      "titulo": "Manuelzão e Miguilim",
+      "autor": "João Guimarães Rosa",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Duas novelas inesquecíveis do sertão: Campo Geral, sobre o menino Miguilim, e Uma Estória de Amor.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/dd/f3/1c/ddf31c1c-c008-c0ef-6d6d-37ab87a6a9b0/1030271785.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Terra de Sol",
+      "autor": "Gustavo Barroso",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/14568669-L.jpg",
+      "descricao": "Estudo clássico sobre a natureza, os costumes, as lendas e o trabalho pecuário no sertão do Norte."
+    },
+    {
+      "titulo": "Heróis e Bandidos",
+      "autor": "Gustavo Barroso",
+      "categoria": "Crônica",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://archive.org/services/img/gustavo-barroso-herois-e-bandidos",
+      "descricao": "Crônicas históricas e sociológicas sobre a origem dos cangaceiros no Nordeste."
+    },
+    {
+      "titulo": "Ao Som da Viola",
+      "autor": "Gustavo Barroso",
+      "categoria": "Literatura de Cordel",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/7171220-L.jpg",
+      "descricao": "Amplo levantamento de cantigas, desafios de repentistas e ciclos tradicionais do folclore nordestino."
+    },
+    {
+      "titulo": "Praias e Várzeas",
+      "autor": "Gustavo Barroso",
+      "categoria": "Contos",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://archive.org/services/img/barrosopraiasvarzeasalmasertaneja",
+      "descricao": "Contos regionais sobre jangadeiros do litoral e moradores das várzeas cearenses."
+    },
+    {
+      "titulo": "No Urubuquaquá, no Pinhém",
+      "autor": "João Guimarães Rosa",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Novelas poéticas do ciclo Corpo de Baile ambientadas nas fazendas e veredas dos gerais.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/14/a8/d2/14a8d221-b0c2-79f8-781a-9ad8a4a6457f/1034041622.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Noites do Sertão",
+      "autor": "João Guimarães Rosa",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "descricao": "Reúne Dão-Lalalão e Buriti, explorando paixões e mistérios noturnos na vida sertaneja.",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/e0/9b/fd/e09bfdf1-c286-f7b2-e2d4-0fa663685794/1034090850.jpg/400x600bb.jpg"
+    },
+    {
+      "titulo": "Corpo Vivo",
+      "autor": "Adonias Filho",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/7987100-L.jpg",
+      "descricao": "A jornada de Cajango entre a vingança nas matas sul-baianas e a busca por redenção."
+    },
+    {
+      "titulo": "O Mulato",
+      "autor": "Aluísio Azevedo",
+      "categoria": "Realismo e Naturalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/96/7d/73/967d7343-8966-1ca6-5cd8-17e7921467ce/9788562069680_cover.jpg/400x600bb.jpg",
+      "descricao": "Romance ambientado em São Luís do Maranhão que denuncia o preconceito racial e a hipocrisia provincial."
+    },
+    {
+      "titulo": "O Cortiço",
+      "autor": "Aluísio Azevedo",
+      "categoria": "Realismo e Naturalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/bc/0d/b8/bc0db84d-c57b-56f1-2106-db3641d373fe/cover.png/400x600bb.jpg",
+      "descricao": "Painel coletivo sobre exploração social e sobrevivência em uma habitação popular do século XIX."
+    },
+    {
+      "titulo": "Casa de Pensão",
+      "autor": "Aluísio Azevedo",
+      "categoria": "Realismo e Naturalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/73/44/cd/7344cd14-70c5-e6d7-27b7-537055d021e3/Alui_sio_Azevedo_Casa_de_Pensa_o.jpg/400x600bb.jpg",
+      "descricao": "A trajetória do estudante maranhense Amâncio de Vasconcelos ao se mudar para a corte."
+    },
+    {
+      "titulo": "Primeiros Cantos",
+      "autor": "Gonçalves Dias",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/ec/0b/07/ec0b0729-e42f-6df3-d649-eb2d113bc1a2/Default.jpg/400x600bb.jpg",
+      "descricao": "Obra inaugural do poeta maranhense contendo a Canção do Exílio e O Canto do Piaga."
+    },
+    {
+      "titulo": "Segundos Cantos",
+      "autor": "Gonçalves Dias",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/11921219-L.jpg",
+      "descricao": "Reunião de poesias líricas e sextilhas de inspiração histórica e nacional."
+    },
+    {
+      "titulo": "Últimos Cantos",
+      "autor": "Gonçalves Dias",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://archive.org/services/img/ultimoscantospo00diasgoog",
+      "descricao": "Coletânea consagrada pelo poema épico-indianista I-Juca-Pirama e Leito de Folhas Verdes."
+    },
+    {
+      "titulo": "A Cinza das Horas",
+      "autor": "Manuel Bandeira",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/7395520-L.jpg",
+      "descricao": "Livro de estreia do poeta recifense, marcado pela melancolia musical e delicadeza lírica."
+    },
+    {
+      "titulo": "Senhora",
+      "autor": "José de Alencar",
+      "categoria": "Romantismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/69/90/43/699043aa-24f1-37c7-73d7-541745a92393/1040922187.jpg/400x600bb.jpg",
+      "descricao": "Clássico romântico de José de Alencar sobre orgulho, casamento por dote e redenção amorosa."
+    },
+    {
+      "titulo": "Libertinagem",
+      "autor": "Manuel Bandeira",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/15105655-L.jpg",
+      "descricao": "Livro fundamental com Evocação do Recife, Vou-me Embora pra Pasárgada e Pneumotórax."
+    },
+    {
+      "titulo": "Estrela da Manhã",
+      "autor": "Manuel Bandeira",
+      "categoria": "Poesia",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://covers.openlibrary.org/b/id/15105655-L.jpg",
+      "descricao": "Poemas de maturidade lírica que mesclam memória afetiva, cotidiano popular e ternura."
+    },
+    {
+      "titulo": "Sagarana",
+      "autor": "João Guimarães Rosa",
+      "categoria": "Contos",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/2f/6a/21/2f6a2136-688a-cfce-f499-de6eb36a61c3/1029052758.jpg/400x600bb.jpg",
+      "descricao": "Nove narrativas magistrais sobre boiadas, jagunços e travessias pelo sertão, incluindo A Hora e Vez de Augusto Matraga."
+    },
+    {
+      "titulo": "Grande Sertão: Veredas",
+      "autor": "João Guimarães Rosa",
+      "categoria": "Regionalismo",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/7a/ec/d4/7aecd40b-098c-9831-c0a0-d0ca726cd4a4/1033562875.jpg/400x600bb.jpg",
+      "descricao": "A travessia épica e metafísica do ex-jagunço Riobaldo e seu amor por Diadorim pelos gerais do sertão."
+    },
+    {
+      "titulo": "Primeiras Estórias",
+      "autor": "João Guimarães Rosa",
+      "categoria": "Contos",
+      "link": "https://www.dominiopublico.gov.br/",
+      "capa": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/cd/98/b4/cd98b435-b93f-ff3a-b7d6-80f83ccf8a11/1030271850.jpg/400x600bb.jpg",
+      "descricao": "Contos breves e poéticos sobre infância, loucura e epifanias no interior sertanejo, como A Terceira Margem do Rio."
     }
   ]
 }

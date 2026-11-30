@@ -2,11 +2,19 @@
   "results": [
     {
       "nome": "Clássicos do Sertão",
-      "descricao": "Obras fundamentais sobre a vida no sertão nordestino."
+      "descricao": "Obras fundamentais sobre a vida, a seca e a resistência no sertão nordestino."
     },
     {
       "nome": "Cordel e Cultura Popular",
-      "descricao": "Folhetos e narrativas da literatura popular nordestina."
+      "descricao": "Folhetos e narrativas rimadas da literatura popular nordestina."
+    },
+    {
+      "nome": "Ciclo da Cana-de-Açúcar",
+      "descricao": "Romances que narram a memória dos antigos engenhos e as mudanças no interior."
+    },
+    {
+      "nome": "Poesia e Memória",
+      "descricao": "Coletâneas poéticas de denúncia social e lirismo de autores nordestinos."
     }
   ]
 }

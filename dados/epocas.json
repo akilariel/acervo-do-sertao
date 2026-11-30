@@ -1,14 +1,24 @@
 {
   "results": [
     {
+      "nome": "Romantismo Sertanejo",
+      "periodo": "1836-1881",
+      "descricao": "Valorização das paisagens brasileiras, das lendas locais e da figura heroica do vaqueiro."
+    },
+    {
+      "nome": "Pré-Modernismo",
+      "periodo": "1902-1922",
+      "descricao": "Período de transição marcado pelo retrato documental e social do sertão e de seus conflitos."
+    },
+    {
       "nome": "Romance de 30",
       "periodo": "1930-1945",
-      "descricao": "Geração de escritores que retrataram a realidade social do Nordeste."
+      "descricao": "Geração de escritores que retrataram a seca, a migração e a realidade social do Nordeste."
     },
     {
       "nome": "Literatura de Cordel",
       "periodo": "Século XIX - atual",
-      "descricao": "Poesia popular impressa em folhetos, típica do Nordeste."
+      "descricao": "Poesia popular impressa em folhetos rimados, patrimônio cultural do Nordeste."
     }
   ]
 }
