@@ -3,9 +3,12 @@ import { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { excluir, listar, salvar } from "@/lib/api";
 import { useApp } from "@/store/useApp";
+import { useRouter } from "next/navigation";
+import { slugColecao } from "@/lib/colecoes";
 
 export default function Categorias() {
   const user = useApp((s) => s.user);
+  const router = useRouter();
   const queryClient = useQueryClient();
   const [nome, setNome] = useState("");
 
@@ -53,10 +56,18 @@ export default function Categorias() {
 
       <div className="lista">
         {categorias.map((cat) => (
-          <div key={cat.id} className="card">
+          <div
+            key={cat.id}
+            className="card"
+            style={{ cursor: "pointer" }}
+            onClick={() => router.push("/categorias/" + slugColecao(cat.nome))}
+          >
             <h3>{cat.nome}</h3>
             {user && (
-              <button className="perigo" onClick={() => apagar.mutate(cat.id)}>
+              <button className="perigo" onClick={(e) => {
+                  e.stopPropagation();
+                  apagar.mutate(cat.id);
+                }}>
                 Excluir
               </button>
             )}
